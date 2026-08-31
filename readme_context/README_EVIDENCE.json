@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "repository": "target",
+    "generated_at": "2026-08-31T01:14:25.074015",
+    "analyzer": "readme3",
+    "version": "2.0-evidence-first",
+    "file_count": 5
+  },
+  "policy": {
+    "purpose": "Repository evidence extraction for documentation generation.",
+    "important_rule": "Signals do not automatically represent confirmed product capabilities."
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "name": "index.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 108,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": ".gitattributes",
+      "name": ".gitattributes",
+      "ext": "",
+      "language": "Other",
+      "size": 66,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "ext": ".md",
+      "language": "Markdown",
+      "size": 25,
+      "text": true,
+      "important": true
+    },
+    {
+      "path": "Informe Estrategia Nacional REDD+ 6nov20.pdf",
+      "name": "Informe Estrategia Nacional REDD+ 6nov20.pdf",
+      "ext": ".pdf",
+      "language": "Other",
+      "size": 13203551,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": ".github/workflows/readme.yml",
+      "name": "readme.yml",
+      "ext": ".yml",
+      "language": "YAML",
+      "size": 223,
+      "text": true,
+      "important": false
+    }
+  ],
+  "structure": {
+    "index.html": 1,
+    ".gitattributes": 1,
+    "README.md": 1,
+    "Informe Estrategia Nacional REDD+ 6nov20.pdf": 1,
+    ".github": 1
+  },
+  "important_files": [
+    "README.md",
+    ".github/workflows/readme.yml"
+  ],
+  "technologies": {},
+  "dependencies": {
+    "npm": [],
+    "python": []
+  },
+  "environment_variables": [],
+  "api": [],
+  "database_tables": [],
+  "capability_signals": {
+    "Mapas / cartografía": {
+      "confidence": "low",
+      "signals": [
+        {
+          "keyword": "mapa",
+          "file": "index.html",
+          "line": 3
+        }
+      ]
+    }
+  },
+  "analysis": {},
+  "existing_readme": {
+    "exists": true,
+    "summary": [
+      "# wordpress_sudaustral"
+    ]
+  }
+}
